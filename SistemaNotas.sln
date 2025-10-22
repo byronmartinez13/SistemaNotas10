@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaNotas.Domain", "SistemaNotas.Domain\SistemaNotas.Domain.csproj", "{646EB28C-74E4-444A-AAF7-94F91F4069BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaNotas.Aplication", "SistemaNotas.Aplication\SistemaNotas.Aplication.csproj", "{DC6F89E1-6F67-4D8E-8100-539D6A60B981}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaNotas.Tests", "SistemaNotas.Tests\SistemaNotas.Tests.csproj", "{FE7AF620-275D-4354-9FBA-ECC8B0DCDA82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{646EB28C-74E4-444A-AAF7-94F91F4069BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{646EB28C-74E4-444A-AAF7-94F91F4069BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{646EB28C-74E4-444A-AAF7-94F91F4069BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{646EB28C-74E4-444A-AAF7-94F91F4069BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC6F89E1-6F67-4D8E-8100-539D6A60B981}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC6F89E1-6F67-4D8E-8100-539D6A60B981}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC6F89E1-6F67-4D8E-8100-539D6A60B981}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC6F89E1-6F67-4D8E-8100-539D6A60B981}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE7AF620-275D-4354-9FBA-ECC8B0DCDA82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE7AF620-275D-4354-9FBA-ECC8B0DCDA82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE7AF620-275D-4354-9FBA-ECC8B0DCDA82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE7AF620-275D-4354-9FBA-ECC8B0DCDA82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SistemaNotas.Aplication/1.0.0": {
+        "dependencies": {
+          "SistemaNotas.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SistemaNotas.Aplication.dll": {}
+        }
+      },
+      "SistemaNotas.Domain/1.0.0": {
+        "runtime": {
+          "SistemaNotas.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SistemaNotas.Aplication/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SistemaNotas.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
